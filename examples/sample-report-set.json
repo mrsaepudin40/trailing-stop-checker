@@ -1,0 +1,28 @@
+{
+  "activated": true,
+  "components": {
+    "activation_and_trigger": 16,
+    "locked_profit_and_giveback": 25,
+    "sizing_and_costs": 25,
+    "trail_vs_volatility": 30
+  },
+  "distance_to_trigger_pct": 1.4286,
+  "giveback_pct_from_peak": 4.6,
+  "giveback_usd_from_peak": 92.0,
+  "hard_blockers": [],
+  "locked_pnl_pct_at_trigger": 10.4,
+  "locked_pnl_usd_at_trigger": 208.0,
+  "notes": [
+    "current price is within one daily move of the trigger \u2014 exit is likely soon"
+  ],
+  "pair": "BTC/USDT",
+  "peak_pnl_pct": 15.0,
+  "portfolio_share_pct": 10.0,
+  "round_trip_cost_pct": 0.22,
+  "score": 96,
+  "side": "long",
+  "trail_in_atr_multiples": 1.3333,
+  "trigger_price": 110400.0,
+  "unrealized_pnl_pct": 12.0,
+  "verdict": "SET"
+}

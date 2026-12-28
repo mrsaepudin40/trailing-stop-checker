@@ -1,0 +1,17 @@
+{
+  "activation_price": 0,
+  "atr_pct": 6.0,
+  "current_price": 185,
+  "entry_price": 200,
+  "fee_pct_per_trade": 0.1,
+  "has_review_plan": false,
+  "has_take_profit": false,
+  "leverage": 20,
+  "pair": "SOL/USDT",
+  "peak_price": 230,
+  "portfolio_usd": 20000,
+  "position_usd": 16000,
+  "side": "long",
+  "spread_pct": 0.05,
+  "trailing_pct": 0.15
+}

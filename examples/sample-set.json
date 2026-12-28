@@ -1,0 +1,17 @@
+{
+  "activation_price": 105000,
+  "atr_pct": 3.0,
+  "current_price": 112000,
+  "entry_price": 100000,
+  "fee_pct_per_trade": 0.1,
+  "has_review_plan": true,
+  "has_take_profit": true,
+  "leverage": 1,
+  "pair": "BTC/USDT",
+  "peak_price": 115000,
+  "portfolio_usd": 20000,
+  "position_usd": 2000,
+  "side": "long",
+  "spread_pct": 0.02,
+  "trailing_pct": 4.0
+}

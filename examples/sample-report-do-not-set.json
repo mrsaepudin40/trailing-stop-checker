@@ -1,0 +1,35 @@
+{
+  "activated": true,
+  "components": {
+    "activation_and_trigger": 8,
+    "locked_profit_and_giveback": 25,
+    "sizing_and_costs": 0,
+    "trail_vs_volatility": 3
+  },
+  "distance_to_trigger_pct": -24.1378,
+  "giveback_pct_from_peak": 0.1725,
+  "giveback_usd_from_peak": 27.6,
+  "hard_blockers": [
+    "current price is already past the trigger \u2014 this stop should have fired; exit or re-plan, do not re-arm it here",
+    "trail is narrower than round-trip fees + spread \u2014 noise exits and pays for the privilege",
+    "position is over 50% of the portfolio",
+    "leverage over 10x \u2014 a normal wick through the trail can liquidate first"
+  ],
+  "locked_pnl_pct_at_trigger": 14.8275,
+  "locked_pnl_usd_at_trigger": 2372.4,
+  "notes": [
+    "trail width is badly mismatched to daily volatility",
+    "no take-profit alongside \u2014 the trail is the only exit plan",
+    "no review plan \u2014 re-check the trail when volatility regime changes"
+  ],
+  "pair": "SOL/USDT",
+  "peak_pnl_pct": 15.0,
+  "portfolio_share_pct": 80.0,
+  "round_trip_cost_pct": 0.25,
+  "score": 20,
+  "side": "long",
+  "trail_in_atr_multiples": 0.025,
+  "trigger_price": 229.655,
+  "unrealized_pnl_pct": -7.5,
+  "verdict": "DO NOT SET"
+}

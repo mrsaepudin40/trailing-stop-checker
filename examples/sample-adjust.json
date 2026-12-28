@@ -1,0 +1,17 @@
+{
+  "activation_price": 3450,
+  "atr_pct": 4.0,
+  "current_price": 3300,
+  "entry_price": 3000,
+  "fee_pct_per_trade": 0.1,
+  "has_review_plan": false,
+  "has_take_profit": false,
+  "leverage": 3,
+  "pair": "ETH/USDT",
+  "peak_price": 3350,
+  "portfolio_usd": 20000,
+  "position_usd": 6000,
+  "side": "long",
+  "spread_pct": 0.05,
+  "trailing_pct": 1.2
+}

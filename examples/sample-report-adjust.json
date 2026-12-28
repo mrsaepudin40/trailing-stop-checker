@@ -1,0 +1,33 @@
+{
+  "activated": false,
+  "components": {
+    "activation_and_trigger": 4,
+    "locked_profit_and_giveback": 25,
+    "sizing_and_costs": 7,
+    "trail_vs_volatility": 15
+  },
+  "distance_to_trigger_pct": -0.297,
+  "giveback_pct_from_peak": 1.34,
+  "giveback_usd_from_peak": 80.4,
+  "hard_blockers": [],
+  "locked_pnl_pct_at_trigger": 10.3267,
+  "locked_pnl_usd_at_trigger": 619.6,
+  "notes": [
+    "trail width is badly mismatched to daily volatility",
+    "trailing stop not yet activated \u2014 it does nothing until activation price",
+    "no take-profit alongside \u2014 the trail is the only exit plan",
+    "position is a large share of the portfolio",
+    "leverage above 2x magnifies the giveback in account terms",
+    "no review plan \u2014 re-check the trail when volatility regime changes"
+  ],
+  "pair": "ETH/USDT",
+  "peak_pnl_pct": 11.6667,
+  "portfolio_share_pct": 30.0,
+  "round_trip_cost_pct": 0.25,
+  "score": 51,
+  "side": "long",
+  "trail_in_atr_multiples": 0.3,
+  "trigger_price": 3309.8,
+  "unrealized_pnl_pct": 10.0,
+  "verdict": "ADJUST FIRST"
+}
